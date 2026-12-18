@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A Fun Website for When You’re Bored | Bored Website</title>
+    <meta
+      name="description"
+      content="Bored? Smash a window, pet a cat, split a log or throw plates. Play four free games right here in your browser or hit Shuffle for a surprise."
+    />
+    <link rel="canonical" href="https://boredwebsite.github.io/" />
+    <link rel="icon" href="assets/gamepad.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#fff9eb" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://boredwebsite.github.io/" />
+    <meta property="og:title" content="A Fun Website for When You’re Bored | Bored Website" />
+    <meta
+      property="og:description"
+      content="Bored? Smash a window, pet a cat, split a log or throw plates. Play four free games right here in your browser or hit Shuffle for a surprise."
+    />
+    <meta
+      property="og:image"
+      content="https://boredwebsite.github.io/assets/glass-smash/cracked-glass-pane.webp"
+    />
+    <meta property="og:image:alt" content="Shards flying from a window in Glass Smash" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="assets/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="arcade.css" />
+    <script>
+      if (location.origin === "https://boredwebsite.github.io") {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          window.dataLayer.push(arguments);
+        };
+        gtag("js", new Date());
+        gtag("config", "G-L90NKRQ5RR");
+        const tag = document.createElement("script");
+        tag.async = true;
+        tag.src = "https://www.googletagmanager.com/gtag/js?id=G-L90NKRQ5RR";
+        document.head.append(tag);
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "A Fun Website for When You’re Bored | Bored Website",
+        "url": "https://boredwebsite.github.io/",
+        "description": "Bored? Smash a window, pet a cat, split a log or throw plates. Play four free games right here in your browser or hit Shuffle for a surprise.",
+        "inLanguage": "en",
+        "image": "https://boredwebsite.github.io/assets/glass-smash/cracked-glass-pane.webp",
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "VideoGame",
+                "name": "Glass Smash",
+                "description": "Break the first window",
+                "gamePlatform": "Web browser",
+                "isAccessibleForFree": true,
+                "url": "https://boredwebsite.github.io/#glass-smash"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "VideoGame",
+                "name": "Pet the Cat",
+                "description": "Stretch the cat’s tail",
+                "gamePlatform": "Web browser",
+                "isAccessibleForFree": true,
+                "url": "https://boredwebsite.github.io/#pet-the-cat"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "VideoGame",
+                "name": "Firewood",
+                "description": "Split a log into quarters",
+                "gamePlatform": "Web browser",
+                "isAccessibleForFree": true,
+                "url": "https://boredwebsite.github.io/#firewood"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "VideoGame",
+                "name": "Plate Smash",
+                "description": "Hit a 10× combo",
+                "gamePlatform": "Web browser",
+                "isAccessibleForFree": true,
+                "url": "https://boredwebsite.github.io/#plate-smash"
+              }
+            }
+          ]
+        }
+      }
+    </script>
+    <script defer src="arcade.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="./" class="wb-brand">Bored Website</a>
+      <nav aria-label="Arcade">
+        <button id="share" type="button" aria-label="Copy game link">
+          <svg
+            aria-hidden="true"
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M9 9H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h12q2 0 2-2v-9q0-2-2-2h-3M12 15V2m-5 5 5-5 5 5"
+            /></svg
+          ><span>Share</span>
+        </button>
+        <a
+          class="wb-button"
+          href="https://whenbored.io/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=header"
+          target="_blank"
+          rel="nofollow noopener noreferrer"
+          >More games to play when bored
+          <svg
+            aria-hidden="true"
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg
+        ></a>
+      </nav>
+    </header>
+    <main>
+      <div class="wb-intro">
+        <h1>A fun website for <span>when you’re bored</span></h1>
+        <p>
+          Pick a free game or hit Shuffle for a surprise. Try the 60-second timer for a challenge.
+        </p>
+      </div>
+      <noscript>Enable JavaScript to play here, or use the game links below.</noscript>
+      <div class="wb-arcade">
+        <section id="player" aria-labelledby="name">
+          <div class="wb-console">
+            <div id="stage">
+              <button id="play" type="button" aria-label="Play Glass Smash">
+                <img
+                  src="assets/glass-smash/cracked-glass-pane.webp"
+                  width="1280"
+                  height="720"
+                  fetchpriority="high"
+                  alt="Shards flying from a window in Glass Smash"
+                />
+                <span class="wb-button"
+                  ><svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      fill="currentColor"
+                      d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z"
+                    /></svg
+                  >Play now</span
+                >
+              </button>
+            </div>
+            <div class="wb-bar">
+              <h2 id="name">Glass Smash</h2>
+              <button id="timer" type="button" aria-pressed="false">
+                <svg
+                  aria-hidden="true"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="14" r="8.5" />
+                  <path d="M10 1h4m-2 5V2m0 12 3-4m3-3 2-2" /></svg
+                ><span>Start timer</span>
+              </button>
+              <button
+                id="fullscreen"
+                type="button"
+                aria-label="Enter fullscreen"
+                title="Enter fullscreen"
+                hidden
+              >
+                <svg
+                  aria-hidden="true"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5" />
+                </svg>
+              </button>
+            </div>
+            <div id="status" role="status"></div>
+          </div>
+          <div class="wb-instructions" aria-live="polite">
+            <p id="finished" hidden>
+              Time’s up! Keep playing or
+              <a
+                class="wb-link"
+                href="https://whenbored.io/category/5-minute-games/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=timer_end"
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+                >try a five-minute game on WhenBored
+                <svg
+                  aria-hidden="true"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </p>
+            <div data-info="glass-smash">
+              <p>
+                Choose Start breaking. Tap a different corner each time until the glass falls.
+                <a
+                  class="wb-link"
+                  href="https://whenbored.io/glass-smash/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=guide_glass-smash#how-to-play"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >Read the guide on WhenBored
+                  <svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M6 5h13v13" /></svg
+                ></a>
+              </p>
+              <small
+                ><a
+                  class="wb-link"
+                  href="https://smashreliefgames.com/glass-smash/"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >Play Glass Smash</a
+                >
+                at
+                <a
+                  class="wb-link"
+                  href="https://smashreliefgames.com/"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >SmashRelief</a
+                ></small
+              >
+            </div>
+            <div data-info="pet-the-cat" hidden>
+              <p>
+                Stroke the cat’s back, then slide from the tail tip out toward the edge of the
+                screen.
+                <a
+                  class="wb-link"
+                  href="https://whenbored.io/pet-the-cat/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=guide_pet-the-cat#how-to-play"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >Read the guide on WhenBored
+                  <svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M6 5h13v13" /></svg
+                ></a>
+              </p>
+              <small
+                ><a
+                  class="wb-link"
+                  href="https://pet-the-cat.pages.dev/"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >Play Pet the Cat at pet-the-cat.pages.dev</a
+                ></small
+              >
+            </div>
+            <div data-info="firewood" hidden>
+              <p>
+                Drag to line up your first cut, then click to swing. Turn the wood before cutting
+                again.
+                <a
+                  class="wb-link"
+                  href="https://whenbored.io/firewood/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=guide_firewood#how-to-play"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >Read the guide on WhenBored
+                  <svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M6 5h13v13" /></svg
+                ></a>
+              </p>
+              <small
+                ><a
+                  class="wb-link"
+                  href="https://screen.toys/firewood/"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >Play Firewood at screen.toys</a
+                ></small
+              >
+            </div>
+            <div data-info="plate-smash" hidden>
+              <p>
+                Choose Start throwing. Tap the wall once a second and keep going until you see 10×.
+                <a
+                  class="wb-link"
+                  href="https://whenbored.io/plate-smash/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=guide_plate-smash#how-to-play"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >Read the guide on WhenBored
+                  <svg
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M6 5h13v13" /></svg
+                ></a>
+              </p>
+              <small
+                ><a
+                  class="wb-link"
+                  href="https://smashreliefgames.com/plate-smash/"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >Play Plate Smash</a
+                >
+                at
+                <a
+                  class="wb-link"
+                  href="https://smashreliefgames.com/"
+                  target="_blank"
+                  rel="nofollow noopener noreferrer"
+                  >SmashRelief</a
+                ></small
+              >
+            </div>
+          </div>
+        </section>
+        <aside aria-labelledby="pick">
+          <div class="wb-heading">
+            <h2 id="pick">Pick a game</h2>
+            <button type="button" id="shuffle">
+              <svg
+                aria-hidden="true"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M3 6h2c5 0 8 12 13 12h3m-3-3 3 3-3 3M3 18h2c2 0 3-1 5-3m4-6c2-2 3-3 5-3h2m-3-3 3 3-3 3"
+                /></svg
+              >Shuffle
+            </button>
+          </div>
+          <button
+            class="wb-choice"
+            type="button"
+            data-game="glass-smash"
+            data-src="https://smashreliefgames.com/embed/glass-smash/"
+            data-cover="assets/glass-smash/cracked-glass-pane.webp"
+            data-alt="Shards flying from a window in Glass Smash"
+            aria-pressed="true"
+            aria-controls="player"
+          >
+            <img
+              width="512"
+              height="512"
+              src="assets/glass-smash/glass-impact.webp"
+              alt="Play Glass Smash"
+            />
+            <span><strong>Glass Smash</strong>Break the first window</span
+            ><svg
+              aria-hidden="true"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path fill="currentColor" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z" />
+            </svg></button
+          ><button
+            class="wb-choice"
+            type="button"
+            data-game="pet-the-cat"
+            data-src="https://pet-the-cat.pages.dev/"
+            data-cover="assets/pet-the-cat/petting-an-orange-cat.webp"
+            data-alt="A hand stroking an orange tabby in Pet the Cat"
+            aria-pressed="false"
+            aria-controls="player"
+          >
+            <img
+              width="512"
+              height="512"
+              src="assets/pet-the-cat/orange-cat.webp"
+              alt="Play Pet the Cat"
+            />
+            <span><strong>Pet the Cat</strong>Stretch the cat’s tail</span
+            ><svg
+              aria-hidden="true"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path fill="currentColor" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z" />
+            </svg></button
+          ><button
+            class="wb-choice"
+            type="button"
+            data-game="firewood"
+            data-src="https://screen.toys/firewood/"
+            data-cover="assets/firewood/splitting-firewood.webp"
+            data-alt="An axe splitting a log on a stump in Firewood"
+            aria-pressed="false"
+            aria-controls="player"
+          >
+            <img
+              width="512"
+              height="512"
+              src="assets/firewood/axe-and-log.webp"
+              alt="Play Firewood"
+            />
+            <span><strong>Firewood</strong>Split a log into quarters</span
+            ><svg
+              aria-hidden="true"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path fill="currentColor" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z" />
+            </svg></button
+          ><button
+            class="wb-choice"
+            type="button"
+            data-game="plate-smash"
+            data-src="https://smashreliefgames.com/embed/plate-smash/"
+            data-cover="assets/plate-smash/china-shards-against-bricks.webp"
+            data-alt="Gold-rimmed china breaking against a brick wall in Plate Smash"
+            aria-pressed="false"
+            aria-controls="player"
+          >
+            <img
+              width="512"
+              height="512"
+              src="assets/plate-smash/gold-rimmed-plate.webp"
+              alt="Play Plate Smash"
+            />
+            <span><strong>Plate Smash</strong>Hit a 10× combo</span
+            ><svg
+              aria-hidden="true"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path fill="currentColor" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z" />
+            </svg>
+          </button>
+        </aside>
+      </div>
+      <section class="wb-next" aria-labelledby="next">
+        <div class="wb-heading">
+          <h2 id="next">More games on WhenBored</h2>
+          <a
+            class="wb-link"
+            href="https://whenbored.io/category/5-minute-games/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=category"
+            target="_blank"
+            rel="nofollow noopener noreferrer"
+            >Browse 5-Minute Games
+            <svg
+              aria-hidden="true"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
+        </div>
+        <div class="wb-grid">
+          <a
+            class="wb-more"
+            href="https://whenbored.io/bottle-smash/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=more_bottle-smash"
+            target="_blank"
+            rel="nofollow noopener noreferrer"
+            ><img
+              width="1280"
+              height="720"
+              loading="lazy"
+              src="assets/bottle-smash/hammer-smashing-amber-bottle.webp"
+              alt="A hammer above colorful glass bottles"
+            />
+            <strong
+              >Bottle Smash
+              <svg
+                aria-hidden="true"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></strong
+            >Turn two bottles into stained glass.</a
+          ><a
+            class="wb-more"
+            href="https://whenbored.io/ride-the-horse/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=more_ride-the-horse"
+            target="_blank"
+            rel="nofollow noopener noreferrer"
+            ><img
+              width="1280"
+              height="720"
+              loading="lazy"
+              src="assets/ride-the-horse/horse-on-a-forest-trail.webp"
+              alt="A forest trail seen from the saddle"
+            />
+            <strong
+              >Ride the Horse
+              <svg
+                aria-hidden="true"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></strong
+            >Find the lake on horseback.</a
+          ><a
+            class="wb-more"
+            href="https://whenbored.io/marugori/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=more_marugori"
+            target="_blank"
+            rel="nofollow noopener noreferrer"
+            ><img
+              width="1280"
+              height="720"
+              loading="lazy"
+              src="assets/marugori/carving-an-ice-sphere.webp"
+              alt="An ice pick shaving a rounded block of ice"
+            />
+            <strong
+              >Marugori
+              <svg
+                aria-hidden="true"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></strong
+            >Carve an ice cube into a ball.</a
+          >
+        </div>
+      </section>
+      <section class="wb-tips" aria-label="Quick game ideas">
+        <details>
+          <summary>What can I play on my phone while I’m waiting?</summary>
+          <p>
+            Try Pet the Cat with one thumb. Slide along the cat’s back, then switch coats and try a
+            second stroke. If your turn comes up, you can stop right there.
+          </p>
+        </details>
+        <details>
+          <summary>How can I challenge a friend?</summary>
+          <p>
+            Open Plate Smash and use Share to copy its link. Once you both have a wall and a tray of
+            dishes, each of you can start the timer. Compare your longest combos after a minute. The
+            game keeps running when the timer ends.
+          </p>
+        </details>
+        <details>
+          <summary>Can I play without downloading anything?</summary>
+          <p>
+            All four games run here in your browser. You’ll need an internet connection. If a game
+            won’t load, follow the link under its instructions to open the original site.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      Bored Website
+      <a
+        class="wb-link"
+        href="https://whenbored.io/?utm_source=boredwebsite.github.io&amp;utm_medium=referral&amp;utm_campaign=bored_website&amp;utm_content=footer"
+        target="_blank"
+        rel="nofollow noopener noreferrer"
+        >Free browser games for a quick break
+        <svg
+          aria-hidden="true"
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 19 19 5M6 5h13v13" /></svg
+      ></a>
+    </footer>
+  </body>
+</html>

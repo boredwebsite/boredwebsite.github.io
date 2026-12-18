@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://boredwebsite.github.io/sitemap.xml
